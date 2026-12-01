@@ -47,6 +47,7 @@ Each study is saved in `studies/YYYY-MM-DD-topic-name/` and includes:
 | 2026-10-06 | [1 Thessalonians 1 & 2 — Faith That Becomes Visible](studies/2026-10-06-1-thessalonians-1-2/) | ✓ Complete | Faithful reputation, turning from idols, hope in Christ’s return, gospel courage, and receiving God’s Word |
 | 2026-10-20 | [1 Thessalonians 4 — Walking to Please God, Waiting for the Lord](studies/2026-10-20-1-thessalonians-4/) | ✓ Complete | Holy living as God’s will, loving believers, quiet faithful work, and the Lord’s coming with the days of Noah and Lot |
 | 2026-11-17 | [Body, Soul, and Spirit Sanctification](studies/2026-11-17-body-soul-spirit/) | ✓ Complete | Sanctifying the whole person (body, soul, and spirit) and walking in holiness so we are blameless at the Lord’s coming |
+| 2026-12-01 | [2 Thessalonians 1 & 2 — Growing Under Pressure, Waiting for the Day of the Lord](studies/2026-12-01-2-thessalonians-1-2/) | ✓ Complete | Faith and love grow under pressure, Christ’s revelation brings relief and judgment, and rumors about the Day of the Lord should not shake us |
 
 ## Study Formats
 
